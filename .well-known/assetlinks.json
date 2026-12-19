@@ -1,13 +1,8 @@
-[
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "io.github.ramansingh0143.twa",
-      "sha256_cert_fingerprints": [
-        "A0:2E:2E:0B:E0:EF:C6:FB:3C:85:2B:62:DA:87:CD:7E:4E:30:18:31:B2:3B:3B:5B:DD:F4:62:8C:65:85:62:51",
-        "84:08:D4:51:7A:99:3B:D7:17:55:79:63:92:00:DA:5F:6D:90:A2:6E:79:48:E4:BD:9D:41:2B:04:1E:54:F1:6B"
-      ]
-    }
-  }
-]
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.krikverse.app",
+        "sha256_cert_fingerprints": ["D4:0D:92:A3:60:34:49:05:4C:0B:B7:1B:86:E5:D0:0E:BC:62:EF:B3:B1:99:9A:42:71:7F:D4:42:D7:33:E9:42"]
+      }
+    }]
